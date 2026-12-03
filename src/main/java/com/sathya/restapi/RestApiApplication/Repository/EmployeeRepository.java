@@ -6,7 +6,7 @@ import org.springframework.stereotype.Repository;
 import com.sathya.restapi.RestApiApplication.model.Employee;
 @Repository
 
-public interaface EmployeeRepository extends JpaRepository<Employee,Long>{
+public interface EmployeeRepository extends JpaRepository<Employee,Long>{
 
 
 	
